@@ -1,0 +1,75 @@
+{
+  "session_id": "6da33536-2bd1-412c-9b15-eed12cb0022b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Mémoire permanente:\n# Mémoire Permanente de l'Agent\n\n\n## Notes importantes\n- Les Projets principaux sont dans ~ \n\n# Erreurs à éviter\n- Ne supprimer jamais les fichiers ou dossiers sans demander confirmation\n\n",
+      "timestamp": "2025-08-03T01:22:58.040318",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "user",
+      "content": "Peux-tu me dire quelle heure il est et ajouter cette information à la mémoire ?",
+      "timestamp": "2025-08-03T01:22:58.040318",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-08-03T01:23:00.283491",
+      "tool": "terminal",
+      "tool_input": {
+        "command": "date"
+      },
+      "tool_output": null
+    },
+    {
+      "role": "tool",
+      "content": "{\"success\": true, \"output\": \"Sun Aug  3 01:23:00 CEST 2025\\n\", \"error\": \"\"}",
+      "timestamp": "2025-08-03T01:23:00.284485",
+      "tool": "terminal",
+      "tool_input": null,
+      "tool_output": {
+        "success": true,
+        "output": "Sun Aug  3 01:23:00 CEST 2025\n",
+        "error": ""
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-08-03T01:23:01.476093",
+      "tool": "add_memory",
+      "tool_input": {
+        "note": "L'utilisateur a demandé l'heure le Sun Aug  3 01:23:00 CEST 2025"
+      },
+      "tool_output": null
+    },
+    {
+      "role": "tool",
+      "content": "{\"success\": true, \"output\": \"Note ajoutée à la mémoire permanente.\"}",
+      "timestamp": "2025-08-03T01:23:01.477588",
+      "tool": "add_memory",
+      "tool_input": null,
+      "tool_output": {
+        "success": true,
+        "output": "Note ajoutée à la mémoire permanente."
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "L'heure actuelle (Sun Aug  3 01:23:00 CEST 2025) a été ajoutée à la mémoire permanente.",
+      "timestamp": "2025-08-03T01:23:02.608453",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    }
+  ],
+  "status": "completed",
+  "created_at": "2025-08-03T01:22:58.040318",
+  "last_updated": "2025-08-03T01:23:02.608477"
+}

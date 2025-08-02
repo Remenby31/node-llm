@@ -1,0 +1,46 @@
+{
+  "session_id": "9a760be2-486f-4b61-b961-678fd74c3ad2",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Mémoire permanente:\n# Mémoire Permanente de l'Agent\n\n\n## Notes importantes\n- Les Projets principaux sont dans ~ \n\n# Erreurs à éviter\n- Ne supprimer jamais les fichiers ou dossiers sans demander confirmation\n\n",
+      "timestamp": "2025-08-03T01:22:42.449601",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "user",
+      "content": "Peux-tu me dire quelle heure il est et ajouter cette information à la mémoire ?",
+      "timestamp": "2025-08-03T01:22:42.449601",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-08-03T01:22:43.468664",
+      "tool": "terminal",
+      "tool_input": {
+        "command": "date"
+      },
+      "tool_output": null
+    },
+    {
+      "role": "tool",
+      "content": "{\"success\": true, \"output\": \"Sun Aug  3 01:22:43 CEST 2025\\n\", \"error\": \"\"}",
+      "timestamp": "2025-08-03T01:22:43.470940",
+      "tool": "terminal",
+      "tool_input": null,
+      "tool_output": {
+        "success": true,
+        "output": "Sun Aug  3 01:22:43 CEST 2025\n",
+        "error": ""
+      }
+    }
+  ],
+  "status": "completed",
+  "created_at": "2025-08-03T01:22:42.449601",
+  "last_updated": "2025-08-03T01:22:44.175563"
+}

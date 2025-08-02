@@ -1,0 +1,53 @@
+{
+  "session_id": "985b1af5-69ad-4383-91ee-a3c83da2dff8",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Mémoire permanente:\n# Mémoire Permanente de l'Agent\n\n\n## Notes importantes\n- Les Projets principaux sont dans ~ \n\n# Erreurs à éviter\n- Ne supprimer jamais les fichiers ou dossiers sans demander confirmation\n\n",
+      "timestamp": "2025-08-03T01:24:17.893983",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "user",
+      "content": "salut, tu peux retenir que j'aime les pommes ?",
+      "timestamp": "2025-08-03T01:24:17.893983",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-08-03T01:24:19.172327",
+      "tool": "add_memory",
+      "tool_input": {
+        "note": "L'utilisateur aime les pommes"
+      },
+      "tool_output": null
+    },
+    {
+      "role": "tool",
+      "content": "{\"success\": true, \"output\": \"Note ajoutée à la mémoire permanente.\"}",
+      "timestamp": "2025-08-03T01:24:19.172498",
+      "tool": "add_memory",
+      "tool_input": null,
+      "tool_output": {
+        "success": true,
+        "output": "Note ajoutée à la mémoire permanente."
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Très bien, j'ai bien noté que vous aimez les pommes.",
+      "timestamp": "2025-08-03T01:24:23.570503",
+      "tool": null,
+      "tool_input": null,
+      "tool_output": null
+    }
+  ],
+  "status": "completed",
+  "created_at": "2025-08-03T01:24:17.893983",
+  "last_updated": "2025-08-03T01:24:23.570527"
+}
